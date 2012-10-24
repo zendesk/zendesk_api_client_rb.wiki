@@ -8,4 +8,5 @@ See:
 
 ```ruby
   query = client.users.search(:query => "test@example.com")
+  client.search(query: 'type:ticket moon').first
 ```
