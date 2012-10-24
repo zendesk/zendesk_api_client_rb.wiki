@@ -1,4 +1,3 @@
-
 # Authentication
 
 *password:*
@@ -14,5 +13,5 @@
   # token found at Settings -> Channels -> API -> Token Access
   config.password = "kX53RIXZKUFhZxSYhRxe7QGFocTkDmmERDxpcddF"
   # these settings then create the following syntax:
-  # curl -u email@domain.com/kX53RIXZKUFhZxSYhRxe7QGFocTkDmmERDxpcddF https://...
+  # curl -u email@domain.com/token:kX53RIXZKUFhZxSYhRxe7QGFocTkDmmERDxpcddF https://...
 ```
