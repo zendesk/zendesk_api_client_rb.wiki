@@ -1,13 +1,17 @@
+
+***
+
+
 # Authentication
 
-*password:*
+**password:**
 ```ruby
   config.username = "email@domain.com"
   config.password = "password"
 ```
 
 
-*token:*
+**token:**
 ```ruby
   config.username = "email@domain.com/token"
   # token found at Settings -> Channels -> API -> Token Access
