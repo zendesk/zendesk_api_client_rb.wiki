@@ -32,3 +32,8 @@ See:
   query = client.users.search(:query => "test@example.com")
   client.search(query: 'type:ticket moon').first
 ```
+
+# Caching
+
+API calls are cached based upon their URI (including path and params)
+See: https://github.com/zendesk/zendesk_api_client_rb/issues/54
