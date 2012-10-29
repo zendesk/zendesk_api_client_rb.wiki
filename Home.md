@@ -32,7 +32,7 @@ See:
   query = client.users.search(:query => "test@example.com")
   client.search(query: 'type:ticket moon').first
 
-  client.tickets.find(id: '24').first
+  client.tickets.find(id: '24')
 
 ```
 
