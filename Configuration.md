@@ -1,5 +1,3 @@
-## Configuration
-
 Initial configuration is handled when creating a `ZendeskAPI::Client` instance.
 ```ruby
   ZendeskAPI::Client.new do |config|

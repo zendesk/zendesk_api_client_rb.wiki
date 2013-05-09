@@ -1,5 +1,3 @@
-## Authentication
-
 The following examples belong inside a a configuration block:
 ```ruby
   ZendeskAPI::Client.new do |config|
