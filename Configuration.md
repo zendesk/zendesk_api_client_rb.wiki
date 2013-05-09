@@ -17,7 +17,7 @@ It should always be in the format "https://mysubdomain.zendesk.com/api/v2".
 Currently, this client **only** supports Zendesk's v2 API.
 However, for forwards compatibility please make sure you have /api/v2 at the end of the URL, otherwise you may get cryptic error messages.
 
-You must set up some form of (authentication)[Authentication.md].
+You must set up some form of [authentication](Authentication).
 
 ### Options
 
