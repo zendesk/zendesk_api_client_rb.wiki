@@ -10,12 +10,12 @@ Initial configuration is handled when creating a `ZendeskAPI::Client` instance.
 
 You must set the URL that will be used as the basis of API calls.
 It should always be in the format "https://mysubdomain.zendesk.com/api/v2".
-```
+```ruby
   config.url = "https://mysubdomain.zendesk.com/api/v2"
 ```
 
 Currently, this client **only** supports Zendesk's v2 API.
-However, for forwards compatibility please make sure you have /api/v2 at the end of the URL, otherwise you may get cryptic error messages.
+For forwards compatibility please make sure you have /api/v2 at the end of the URL, otherwise you may get cryptic error messages.
 
 You must set up some form of [authentication](Authentication).
 
@@ -24,14 +24,14 @@ You must set up some form of [authentication](Authentication).
 Setting the retry option to true will, after hitting the [rate limit](http://developer.zendesk.com/documentation/rest_api/introduction.html#rate-limiting):
 notify the user, sleep automatically (based on the X-Retry-After header), and then retry the request.
 
-```
+```ruby
   config.retry = true
 ```
 
 Logging can be controlled with the logger option. By default the logger will
 log WARN messages to STDERR.
 
-```
+```ruby
   # Both of these settings are the default:
   config.logger = nil
   config.logger = true
@@ -43,7 +43,7 @@ log WARN messages to STDERR.
 
 You may change the faraday adapter through the adapter option or by setting `Faraday.default_adapter`.
 
-```
+```ruby
   config.adapter = :patron
 ```
 
