@@ -21,7 +21,7 @@ You must set up some form of [authentication](Authentication).
 
 ### Options
 
-Setting the retry option to true will, after hitting the [rate limit](http://developer.zendesk.com/documentation/rest_api/introduction.html#rate-limiting):
+Setting the retry option to true will, after hitting the [rate limit](http://developer.zendesk.com/documentation/rest_api/introduction.html#rate-limiting) for an endpoint:
 notify the user, sleep automatically (based on the X-Retry-After header), and then retry the request.
 
 ```ruby
@@ -47,7 +47,14 @@ You may change the faraday adapter through the adapter option or by setting `Far
   config.adapter = :patron
 ```
 
+You may change the request/response cache by setting the cache option.
+
+```ruby
+  config.cache = ActiveSupport::Cache::MemoryStore.new
+```
+
+For more information see the [Caching](Caching) page.
+
 ### Change a Configuration Setting
 
 The configuration can be accessed after Client initialization through `ZendeskAPI::Client#config`.
-
