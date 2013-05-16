@@ -1,3 +1,13 @@
+### Callbacks
+
+Callbacks can be added to the ZendeskAPI::Client instance and will be called (with the response env) after all response middleware on a successful request.
+
+```ruby
+client.insert_callback do |env|
+  puts env[:response_headers]
+end
+```
+
 ### Special Case: Current user
 
 Use either of the following to obtain the current user instance:

@@ -51,6 +51,22 @@ The methods under ZendeskAPI::Client (such as .tickets) return an instance of Ze
 Actual requests may not be sent until an explicit ZendeskAPI::Collection#fetch, ZendeskAPI::Collection#to_a, or applicable methods such
 as #each are called.
 
+### Resource management
+
+Individual resources can be created, modified, saved, and destroyed.
+
+```ruby
+ticket = client.tickets[0] # ZendeskAPI::Ticket.find(client, :id => 1)
+ticket.priority = "urgent"
+ticket.attributes # => { "priority" => "urgent", ... }
+ticket.save # PUT /api/v2/tickets/1.json => true
+ticket.destroy # DELETE /api/v2/tickets/1.json => true
+
+ZendeskAPI::Ticket.new(client, { :priority => "urgent" })
+ticket.new_record? # => true
+ticket.save # POST /api/v2/tickets.json
+```
+
 ### Caveats
 
 Resource updating is implemented by sending only the `changed?` attributes to the server (see `ZendeskAPI::TrackChanges`).
