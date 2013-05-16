@@ -1,8 +1,8 @@
-* [General Usage](General Usage)
-* [Configuration](Configuration)
-* [Authentication](Authentication)
-* [Search](Search)
-* [Side-Loading](Side-Loading)
-* [Caching](Caching)
-* [Miscellaneous](Misc)
-* [Extras](Extras)
+* [[General Usage]]
+* [[Configuration]]
+* [[Authentication]]
+* [[Search]]
+* [[Side-Loading]]
+* [[Caching]]
+* [[Miscellaneous|Misc]]
+* [[Extras]]
