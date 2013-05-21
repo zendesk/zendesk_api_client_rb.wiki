@@ -1,6 +1,7 @@
 * [[General Usage]]
 * [[Configuration]]
 * [[Authentication]]
+* [[Collections]]
 * [[Search]]
 * [[Side-Loading]]
 * [[Caching]]
