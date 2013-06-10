@@ -2,8 +2,7 @@
 
 Resources continue to work the same, however additional methods have been added.
 
-For all #find, #create, #save, #update, #destroy methods, a similarly-named method with an added bang (e.g. #save -> #save!) has
-been added that will not rescue errors and will instead pass them to the user.
+For all #find, #create, #save, #update, #destroy methods, a similarly-named method with a bang (e.g. #save -> #save!) has been added that will not rescue errors and will instead pass them to the user.
 
 For example:
 ```ruby
