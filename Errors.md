@@ -23,7 +23,7 @@ methods have been added that will not rescue errors.
 For instance, ZendeskAPI::Collection#fetch! has been added. However, array methods called
 on an unloaded collection will not raise an error.
 
-```
+```ruby
 tickets = client.tickets(:path => "/nonexistent") # => ZendeskAPI::Collection
 
 tickets.fetch # => []
