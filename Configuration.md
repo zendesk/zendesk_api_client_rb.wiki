@@ -17,7 +17,7 @@ It should always be in the format "https://mysubdomain.zendesk.com/api/v2".
 Currently, this client **only** supports Zendesk's v2 API.
 For forwards compatibility please make sure you have /api/v2 at the end of the URL, otherwise you may get cryptic error messages.
 
-You must set up some form of [authentication](Authentication).
+You must set up some form of [authentication](#authentication).
 
 ### Options
 
@@ -58,3 +58,27 @@ For more information see the [Caching](Caching) page.
 ### Change a Configuration Setting
 
 The configuration can be accessed after Client initialization through `ZendeskAPI::Client#config`.
+
+## Authentication
+
+### Basic Password Authentication
+```ruby
+  config.username = "email@domain.com"
+  config.password = "password"
+```
+
+### Token Authentication
+
+```ruby
+  config.username = "email@domain.com"
+  # token found at Settings -> Channels -> API -> Token Access
+  config.token = "kX53RIXZKUFhZxSYhRxe7QGFocTkDmmERDxpcddF"
+  # these settings then create the following syntax:
+  # curl -u email@domain.com/token:kX53RIXZKUFhZxSYhRxe7QGFocTkDmmERDxpcddF https://...
+```
+
+### OAuth
+
+```ruby
+  config.access_token = "kX53RIXZKUFhZxSYhRxe7QGFocTkDmmERDxpcddF"
+```
