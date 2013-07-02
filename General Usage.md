@@ -31,7 +31,7 @@ ZendeskAPI::Ticket.create(client, :subject => "Test Ticket", :comment => { :valu
 ZendeskAPI::Ticket.find(client, :id => 1)
 
 # DELETE /api/v2/tickets/1.json
-ZendeskAPI::Ticket.delete(client, :id => 1)
+ZendeskAPI::Ticket.destroy(client, :id => 1)
 ```
 
 Another way is to use the [collection](Collection) methods under client.
@@ -44,7 +44,7 @@ client.tickets.find(:id => 1)
 # POST /api/v2/tickets.json
 client.tickets.create(:subject => "Test Ticket", :comment => { :value => "This is a test" }, :submitter_id => client.current_user.id, :priority => "urgent")
 # DELETE /api/v2/tickets/1.json
-client.tickets.delete(:id => 1)
+client.tickets.destroy(:id => 1)
 ```
 
 The methods under ZendeskAPI::Client (such as .tickets) return an instance of ZendeskAPI::Collection a lazy-loaded list of that resource.
