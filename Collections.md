@@ -1,4 +1,4 @@
-A Collection is a lazy-loaded array of resources (e.g. Tickets, Users, ...) with some helper methods for pagination.
+A Collection is a lazy-loaded array of resources (e.g. Tickets, Users, ...) with some helper methods for pagination. Actual requests may not be sent until an explicit ZendeskAPI::Collection#fetch, ZendeskAPI::Collection#to_a, or an applicable methods such as #each.
 
 ### Initialization
 
