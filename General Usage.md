@@ -34,7 +34,7 @@ ZendeskAPI::Ticket.find(client, :id => 1)
 ZendeskAPI::Ticket.destroy(client, :id => 1)
 ```
 
-Another way is to use the [collection](Collection) methods under client.
+Another way is to use the [collection](Collections) methods under client.
 
 ```ruby
 # GET /api/v2/tickets.json
