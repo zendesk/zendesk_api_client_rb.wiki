@@ -6,5 +6,4 @@
 * [[Caching]]
 * [[Miscellaneous|Misc]]
 * [[Errors]]
-* [[Extras]]
 * [[OAuth]]
