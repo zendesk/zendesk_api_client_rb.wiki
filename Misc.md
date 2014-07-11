@@ -38,3 +38,17 @@ ticket.comment.uploads << "img.jpg"
 ticket.comment.uploads << File.new("img.jpg")
 ticket.save
 ```
+
+### Request Timeouts
+
+```ruby
+client = ZendeskAPI::Client.new do |config|
+   ...
+   config.client_options = {
+      :request => {
+       :timeout => 5,
+       :open_timeout => 2
+     }
+   }
+end
+```
