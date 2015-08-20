@@ -8,6 +8,7 @@ See:
 ```ruby
   # Corresponds to /api/v2/users/search?query="test@example.com"
   # http://developer.zendesk.com/documentation/rest_api/users.html#search-users
+  # This is a special case for users only; other resources do not have this search API.
   client.users.search(:query => "test@example.com")
 
   # Corresponds to /api/v2/search?query="type:ticket moon"
