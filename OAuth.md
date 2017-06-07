@@ -21,10 +21,10 @@ auth_url = client.implicit.authorize_url(:redirect_uri => 'https://example.com/'
 # That token can only be accessed by client-side javascript and will never be sent to the server
  
 # Password strategy
-token = client.password.get_token('{zendesk username}', '{zendesk password}', scope: ["read", "write"])
+token = client.password.get_token('{zendesk username}', '{zendesk password}', scope: "read write")
  
 # Client credentials strategy
-token = client.client_credentials.get_token(user_id: {zendesk user_id}, scope: ["read", "write"])
+token = client.client_credentials.get_token(user_id: {zendesk user_id}, scope: "read write")
  
 # Sample API request
 client = ZendeskAPI::Client.new do |c|
