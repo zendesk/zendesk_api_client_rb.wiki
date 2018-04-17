@@ -17,6 +17,9 @@ See:
 
   # Finding by id
   client.tickets.find(id: '24')
+
+  # Finding Organizations by external_id
+  client.organizations.search(:external_id => '0011I000009Ui7cQAC')
 ```
 
 Also relevant is the page on [client-side caching](Caching#client-side-caching).
