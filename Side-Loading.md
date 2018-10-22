@@ -34,4 +34,4 @@ ticket.requester # => #<ZendeskAPI::User id=...>
 ```
 
 Currently, this feature is limited to only a few resources and their associations.
-They are documented on [developer.zendesk.com](http://developer.zendesk.com/documentation/rest_api/introduction.html#side-loading-\(beta\)).
+They are documented on [developer.zendesk.com](https://developer.zendesk.com/rest_api/docs/core/side_loading).
