@@ -14,7 +14,7 @@ and follow normal [Bundler](http://gembundler.com/) installation and execution p
 
 ### Usage
 
-The result of [configuration](Configuration) is an instance of ZendeskAPI::Client which can then be used in two different methods.
+The result of [configuration](Configuration) is an instance of `ZendeskAPI::Client` which can then be used in two different methods.
 
 One way to use the client is to pass it in as an argument to individual classes.
 
@@ -47,9 +47,9 @@ client.tickets.create(:subject => "Test Ticket", :comment => { :value => "This i
 client.tickets.destroy(:id => 1)
 ```
 
-The methods under ZendeskAPI::Client (such as .tickets) return an instance of ZendeskAPI::Collection a lazy-loaded list of that resource.
-Actual requests may not be sent until an explicit ZendeskAPI::Collection#fetch, ZendeskAPI::Collection#to_a, or applicable methods such
-as #each are called.
+The methods under `ZendeskAPI::Client` (such as .tickets) return an instance of `ZendeskAPI::Collection` a lazy-loaded list of that resource.
+Actual requests may not be sent until an explicit `ZendeskAPI::Collection#fetch`, `ZendeskAPI::Collection#to_a`, or applicable methods such
+as `#each` are called.
 
 ### Resource management
 
@@ -69,7 +69,7 @@ ticket.save # POST /api/v2/tickets.json
 
 ### Caveats
 
-Resource updating is implemented by sending only the `changed?` attributes to the server (see `ZendeskAPI::TrackChanges`).
+Resource updating is implemented by sending only the `#changed?` attributes to the server (see `ZendeskAPI::TrackChanges`).
 Unfortunately, this module only hooks into `Hash` meaning any changes to an `Array`not resulting in a new instance will not be tracked and sent.
 
 ```
@@ -86,3 +86,5 @@ zendesk_api_client_rb $ bundle console
 > a.changed?(:tags)
  => true
 ```
+
+Please keep in mind that the valid properties for your objects can be found in the [API reference](https://developer.zendesk.com/api-reference) and you need to use `_id` fields for associations, you can't pass association objects as you do in ActiveRecord.
